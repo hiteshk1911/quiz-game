@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is 5 + 3?",
+    "correct_answer": "8",
+    "incorrect_answers": ["7", "9", "6"],
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 12 - 7?",
+    "correct_answer": "5",
+    "incorrect_answers": ["6", "4", "7"],
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 9 × 3?",
+    "correct_answer": "27",
+    "incorrect_answers": ["21", "24", "30"],
+    "difficulty": "easy"
+  },
+  {
+    "question": "What is 15 ÷ 3?",
+    "correct_answer": "5",
+    "incorrect_answers": ["3", "6", "4"],
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the square of 6?",
+    "correct_answer": "36",
+    "incorrect_answers": ["30", "42", "32"],
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is 7 × 8?",
+    "correct_answer": "56",
+    "incorrect_answers": ["54", "49", "63"],
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the cube of 3?",
+    "correct_answer": "27",
+    "incorrect_answers": ["9", "18", "36"],
+    "difficulty": "medium"
+  },
+  {
+    "question": "What is the value of √144?",
+    "correct_answer": "12",
+    "incorrect_answers": ["14", "10", "16"],
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is 25 × 4?",
+    "correct_answer": "100",
+    "incorrect_answers": ["75", "90", "110"],
+    "difficulty": "hard"
+  },
+  {
+    "question": "What is 121 ÷ 11?",
+    "correct_answer": "11",
+    "incorrect_answers": ["10", "12", "9"],
+    "difficulty": "hard"
+  }
+]
